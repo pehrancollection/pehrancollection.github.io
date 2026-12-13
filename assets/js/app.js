@@ -8,6 +8,8 @@
   var onSale = function (p) { return cur(p) < p.price; };
   var off = function (p) { return Math.round(100 - cur(p) / p.price * 100); };
   var href = function (f) { return R + (f === 'index' ? 'index.html' : 'pages/' + f + '.html'); };
+  /* Keep remote product image URLs absolute; prefix only local site paths. */
+  var imageSrc = function (u) { return /^(https?:)?\\/\\//i.test(String(u || '')) ? String(u) : R + String(u || ''); };
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var byId = function (id) { return P.filter(function (p) { return p.id === id; })[0]; };
 
@@ -36,7 +38,7 @@
   /* ---------- product card ---------- */
   function card(p) {
     var tag = !p.inStock ? '<span class="bdg">Sold out</span>' : onSale(p) ? '<span class="bdg sale">-' + off(p) + '%</span>' : p.newArrival ? '<span class="bdg">New</span>' : '';
-    return '<a class="card" href="' + R + 'pages/product-details.html?id=' + p.id + '"><div class="ph"><img loading="lazy" src="' + R + p.images[0] + '" alt="' + esc(p.name) + '">' + (p.images[1] ? '<img class="alt" loading="lazy" src="' + R + p.images[1] + '" alt="">' : '') + tag + '</div><h3>' + esc(p.name) + '</h3><p class="pr">' + money(cur(p)) + (onSale(p) ? '<s>' + money(p.price) + '</s>' : '') + '</p></a>';
+    return '<a class="card" href="' + R + 'pages/product-details.html?id=' + p.id + '"><div class="ph"><img loading="lazy" src="' + imageSrc(p.images[0]) + '" alt="' + esc(p.name) + '">' + (p.images[1] ? '<img class="alt" loading="lazy" src="' + imageSrc(p.images[1]) + '" alt="">' : '') + tag + '</div><h3>' + esc(p.name) + '</h3><p class="pr">' + money(cur(p)) + (onSale(p) ? '<s>' + money(p.price) + '</s>' : '') + '</p></a>';
   }
 
   /* ---------- home ---------- */
@@ -52,7 +54,7 @@
   $$('[data-tiles]').forEach(function (e) {
     e.innerHTML = CT.filter(function (c) { return c.type === 'cat'; }).map(function (c) {
       var p = P.filter(function (x) { return x.category === c.id; })[0];
-      return '<a class="tile" href="' + href(c.page) + '"><img loading="lazy" src="' + R + (p ? p.images[0] : '') + '" alt="">' + '<span>' + c.name + '</span></a>';
+      return '<a class="tile" href="' + href(c.page) + '"><img loading="lazy" src="' + (p ? imageSrc(p.images[0]) : '') + '" alt="">' + '<span>' + c.name + '</span></a>';
     }).join('');
   });
   var nlf = $('#nl'); if (nlf) nlf.addEventListener('submit', function (e) { e.preventDefault(); toast('Newsletter is not connected yet.'); });
@@ -94,17 +96,17 @@
       document.title = p.name + ' | PEHRAAN COLLECTION, Pakistan';
       var md = $('meta[name=description]'); if (md) md.content = p.name + ' - buy online from PEHRAAN COLLECTION, Dera Ghazi Khan. Delivery across Pakistan.';
       var ld = document.createElement('script'); ld.type = 'application/ld+json';
-      ld.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'Product', name: p.name, sku: p.sku, description: p.description, image: p.images.map(function (i) { return C.siteUrl + i; }), brand: { '@type': 'Brand', name: 'PEHRAAN COLLECTION' }, offers: { '@type': 'Offer', priceCurrency: 'PKR', price: cur(p), availability: 'https://schema.org/' + (p.inStock ? 'InStock' : 'OutOfStock'), url: location.href } });
+      ld.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'Product', name: p.name, sku: p.sku, description: p.description, image: p.images.map(function (i) { return imageSrc(i); }), brand: { '@type': 'Brand', name: 'PEHRAAN COLLECTION' }, offers: { '@type': 'Offer', priceCurrency: 'PKR', price: cur(p), availability: 'https://schema.org/' + (p.inStock ? 'InStock' : 'OutOfStock'), url: location.href } });
       document.head.appendChild(ld);
       var sel = { size: p.sizes.length === 1 ? p.sizes[0] : '', color: p.colors.length === 1 ? p.colors[0] : '' }, qty = 1;
       var group = function (k, label, arr) { return '<div class="og"><b>' + label + (sel[k] && arr.length === 1 ? '' : ' (select one)') + '</b><div class="opts" data-k="' + k + '">' + arr.map(function (v) { return '<button type="button" class="' + (sel[k] === v ? 'on' : '') + '">' + esc(v) + '</button>'; }).join('') + '</div></div>'; };
-      PD.innerHTML = '<div class="gal"><div class="main"><img id="mi" src="' + R + p.images[0] + '" alt="' + esc(p.name) + '"></div><div class="thumbs">' + p.images.map(function (im, n) { return '<button type="button" class="' + (n ? '' : 'on') + '" aria-label="Image ' + (n + 1) + '"><img src="' + R + im + '" alt=""></button>'; }).join('') + '</div></div>' +
+      PD.innerHTML = '<div class="gal"><div class="main"><img id="mi" src="' + R + p.images[0] + '" alt="' + esc(p.name) + '"></div><div class="thumbs">' + p.images.map(function (im, n) { return '<button type="button" class="' + (n ? '' : 'on') + '" aria-label="Image ' + (n + 1) + '"><img src="' + imageSrc(im) + '" alt=""></button>'; }).join('') + '</div></div>' +
         '<div><h1>' + esc(p.name) + '</h1><p class="big">' + money(cur(p)) + (onSale(p) ? ' <s>' + money(p.price) + '</s><span class="off">' + off(p) + '% off</span>' : '') + '</p><p class="stock ' + (p.inStock ? '' : 'no') + '">' + (p.inStock ? 'In stock' : 'Out of stock') + ' &middot; SKU ' + esc(p.sku) + '</p><p style="margin-top:12px">' + esc(p.description) + '</p>' +
         group('size', 'Size', p.sizes) + group('color', 'Colour', p.colors) +
         '<div class="og"><b>Quantity</b><div class="qty"><button type="button" id="mn" aria-label="Decrease">-</button><span id="qv">1</span><button type="button" id="pl" aria-label="Increase">+</button></div></div><p class="err" id="err" role="alert"></p>' +
         '<div class="acts"><button class="btn" id="add"' + (p.inStock ? '' : ' disabled') + '>Add to cart</button><button class="btn ghost" id="buy"' + (p.inStock ? '' : ' disabled') + '>Buy now</button></div>' +
         '<div class="info"><b>Delivery</b><p>Dispatched from ' + esc(C.location) + '. Delivery time and charges: [PLACEHOLDER - confirm your delivery details].</p></div></div>';
-      $$('.thumbs button').forEach(function (b, n) { b.addEventListener('click', function () { $('#mi').src = R + p.images[n]; $$('.thumbs button').forEach(function (x) { x.classList.remove('on'); }); b.classList.add('on'); }); });
+      $$('.thumbs button').forEach(function (b, n) { b.addEventListener('click', function () { $('#mi').src = imageSrc(p.images[n]); $$('.thumbs button').forEach(function (x) { x.classList.remove('on'); }); b.classList.add('on'); }); });
       $$('.opts').forEach(function (o) { o.addEventListener('click', function (e) { if (e.target.tagName !== 'BUTTON') return; sel[o.dataset.k] = e.target.textContent; $$('button', o).forEach(function (x) { x.classList.toggle('on', x === e.target); }); $('#err').textContent = ''; }); });
       $('#mn').onclick = function () { qty = Math.max(1, qty - 1); $('#qv').textContent = qty; };
       $('#pl').onclick = function () { qty = Math.min(10, qty + 1); $('#qv').textContent = qty; };
@@ -122,7 +124,7 @@
     var drawCart = function () {
       var ls = cartLines();
       if (!ls.length) { CP.innerHTML = '<div><p>Your cart is empty.</p><p style="margin-top:16px"><a class="btn" href="' + href('shop') + '">Continue shopping</a></p></div>'; return; }
-      CP.innerHTML = '<div>' + ls.map(function (l, n) { return '<div class="row"><img src="' + R + l.p.images[0] + '" alt=""><div><a href="' + R + 'pages/product-details.html?id=' + l.p.id + '"><b>' + esc(l.p.name) + '</b></a><small>Size: ' + esc(l.i.size) + ' | Colour: ' + esc(l.i.color) + '</small><small>' + money(l.unit) + ' each</small><button class="rm" data-rm="' + n + '">Remove</button></div><div><div class="qty"><button data-d="' + n + '" aria-label="Decrease">-</button><span>' + l.i.qty + '</span><button data-u="' + n + '" aria-label="Increase">+</button></div><p style="text-align:right;margin-top:6px">' + money(l.line) + '</p></div></div>'; }).join('') + '</div><aside class="box"><h2>Order summary</h2><div class="t"><span>Subtotal</span><span>' + money(subtotal()) + '</span></div><div class="t"><span>Delivery</span><span>Confirmed on WhatsApp</span></div><div class="t big"><b>Total</b><b>' + money(subtotal()) + '</b></div><p style="margin-top:16px"><a class="btn" href="' + href('checkout') + '">Checkout</a></p></aside>';
+      CP.innerHTML = '<div>' + ls.map(function (l, n) { return '<div class="row"><img src="' + imageSrc(l.p.images[0]) + '" alt=""><div><a href="' + R + 'pages/product-details.html?id=' + l.p.id + '"><b>' + esc(l.p.name) + '</b></a><small>Size: ' + esc(l.i.size) + ' | Colour: ' + esc(l.i.color) + '</small><small>' + money(l.unit) + ' each</small><button class="rm" data-rm="' + n + '">Remove</button></div><div><div class="qty"><button data-d="' + n + '" aria-label="Decrease">-</button><span>' + l.i.qty + '</span><button data-u="' + n + '" aria-label="Increase">+</button></div><p style="text-align:right;margin-top:6px">' + money(l.line) + '</p></div></div>'; }).join('') + '</div><aside class="box"><h2>Order summary</h2><div class="t"><span>Subtotal</span><span>' + money(subtotal()) + '</span></div><div class="t"><span>Delivery</span><span>Confirmed on WhatsApp</span></div><div class="t big"><b>Total</b><b>' + money(subtotal()) + '</b></div><p style="margin-top:16px"><a class="btn" href="' + href('checkout') + '">Checkout</a></p></aside>';
     };
     CP.addEventListener('click', function (e) {
       var t = e.target, c = getCart(); var rm = t.dataset.rm, d = t.dataset.d, u = t.dataset.u;
