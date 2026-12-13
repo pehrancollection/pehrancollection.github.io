@@ -1,4 +1,4 @@
-/* Temporary external reference photography for preview; replace URLs with owned product photos before launch. */
+/* Category-matched external reference photography for preview; replace with owned product photos before launch. */
 window.PC_PRODUCTS = [
   {
     "id": "PC-1001",
@@ -8,8 +8,8 @@ window.PC_PRODUCTS = [
     "price": 6500,
     "salePrice": 5200,
     "images": [
-      "https://mtjonline.com/cdn/shop/files/01_42dc7a3a-503f-4ca9-8087-320f018927dd_1370x.jpg?v=1757317744",
-      "https://www.nishatlinenuae.com/cdn/shop/files/42508013--_1_4f79854b-5790-4db1-8d15-6407553fe587.jpg?v=1744436443&width=600"
+      "https://www.alkaramstudio.com/cdn/shop/articles/Men_s_Shalwar_Kameez_and_Kurta_Collection_2026_The_Ultimate_Guide_to_Dressing_Well_in_Pakistan_e3e41a05-2ed5-46e8-a615-a97346561abe.png?v=1781696918",
+      "https://www.amirkhancouture.com/cdn/shop/products/1_0031_DSC01235copy.jpg?v=1676750604"
     ],
     "sizes": [
       "S",
@@ -37,8 +37,8 @@ window.PC_PRODUCTS = [
     "price": 8900,
     "salePrice": null,
     "images": [
-      "https://mtjonline.com/cdn/shop/files/01_42dc7a3a-503f-4ca9-8087-320f018927dd_1370x.jpg?v=1757317744",
-      "https://www.nishatlinenuae.com/cdn/shop/files/42508013--_1_4f79854b-5790-4db1-8d15-6407553fe587.jpg?v=1744436443&width=600"
+      "https://www.amirkhancouture.com/cdn/shop/products/1_0031_DSC01235copy.jpg?v=1676750604",
+      "https://www.alkaramstudio.com/cdn/shop/products/R-TP-357_1.jpg?v=1693470774&width=600"
     ],
     "sizes": [
       "S",
@@ -65,7 +65,7 @@ window.PC_PRODUCTS = [
     "price": 4800,
     "salePrice": null,
     "images": [
-      "https://mtjonline.com/cdn/shop/files/01_42dc7a3a-503f-4ca9-8087-320f018927dd_1370x.jpg?v=1757317744",
+      "https://www.alkaramstudio.com/cdn/shop/products/R-TP-357_1.jpg?v=1693470774&width=600",
       "https://www.nishatlinenuae.com/cdn/shop/files/42508013--_1_4f79854b-5790-4db1-8d15-6407553fe587.jpg?v=1744436443&width=600"
     ],
     "sizes": [
@@ -93,8 +93,8 @@ window.PC_PRODUCTS = [
     "price": 7500,
     "salePrice": 6200,
     "images": [
-      "https://mtjonline.com/cdn/shop/files/01_42dc7a3a-503f-4ca9-8087-320f018927dd_1370x.jpg?v=1757317744",
-      "https://www.nishatlinenuae.com/cdn/shop/files/42508013--_1_4f79854b-5790-4db1-8d15-6407553fe587.jpg?v=1744436443&width=600"
+      "https://www.nishatlinenuae.com/cdn/shop/files/42508013--_1_4f79854b-5790-4db1-8d15-6407553fe587.jpg?v=1744436443&width=600",
+      "https://www.alkaramstudio.com/cdn/shop/articles/Men_s_Shalwar_Kameez_and_Kurta_Collection_2026_The_Ultimate_Guide_to_Dressing_Well_in_Pakistan_e3e41a05-2ed5-46e8-a615-a97346561abe.png?v=1781696918"
     ],
     "sizes": [
       "S",
@@ -121,8 +121,8 @@ window.PC_PRODUCTS = [
     "price": 9800,
     "salePrice": 7900,
     "images": [
-      "https://cdn-live.sanaullastore.com/products/product_images/crimson-luxury-lawn-by-saira-shakira-2021-collection---rani-sahiba-cr21ls-6b-amber-_1_.jpg",
-      "https://pehnawastore.pk/cdn/shop/files/L25-5B-_5_1024x1024_fb72a04a-3180-4b57-9329-6399b13b087c.jpg?v=1745073197&width=533"
+      "https://saraclothes.com/cdn/shop/products/ASR233P20-052A0313-1_900x_da415bca-e7f2-4720-9b4d-947b45c004ae.jpg?v=1705833213",
+      "https://cdn-live.sanaullastore.com/products/product_images/crimson-luxury-lawn-by-saira-shakira-2021-collection---rani-sahiba-cr21ls-6b-amber-_1_.jpg"
     ],
     "sizes": [
       "S",
@@ -178,8 +178,8 @@ window.PC_PRODUCTS = [
     "price": 3900,
     "salePrice": null,
     "images": [
-      "https://cdn-live.sanaullastore.com/products/product_images/crimson-luxury-lawn-by-saira-shakira-2021-collection---rani-sahiba-cr21ls-6b-amber-_1_.jpg",
-      "https://pehnawastore.pk/cdn/shop/files/L25-5B-_5_1024x1024_fb72a04a-3180-4b57-9329-6399b13b087c.jpg?v=1745073197&width=533"
+      "https://pehnawastore.pk/cdn/shop/files/L25-5B-_5_1024x1024_fb72a04a-3180-4b57-9329-6399b13b087c.jpg?v=1745073197&width=533",
+      "https://saraclothes.com/cdn/shop/products/ASR233P20-052A0313-1_900x_da415bca-e7f2-4720-9b4d-947b45c004ae.jpg?v=1705833213"
     ],
     "sizes": [
       "S",
@@ -206,8 +206,8 @@ window.PC_PRODUCTS = [
     "price": 5600,
     "salePrice": null,
     "images": [
-      "https://cdn-live.sanaullastore.com/products/product_images/crimson-luxury-lawn-by-saira-shakira-2021-collection---rani-sahiba-cr21ls-6b-amber-_1_.jpg",
-      "https://pehnawastore.pk/cdn/shop/files/L25-5B-_5_1024x1024_fb72a04a-3180-4b57-9329-6399b13b087c.jpg?v=1745073197&width=533"
+      "https://saraclothes.com/cdn/shop/products/ASR233P20-052A0313-1_900x_da415bca-e7f2-4720-9b4d-947b45c004ae.jpg?v=1705833213",
+      "https://cdn-live.sanaullastore.com/products/product_images/crimson-luxury-lawn-by-saira-shakira-2021-collection---rani-sahiba-cr21ls-6b-amber-_1_.jpg"
     ],
     "sizes": [
       "S",
@@ -234,8 +234,8 @@ window.PC_PRODUCTS = [
     "price": 3500,
     "salePrice": null,
     "images": [
-      "https://www.yourlibaas.com/cdn/shop/files/ZESH5webp_96cfbf4f-8f05-4f1a-8969-c4a91825fd52_1200x1200.webp?v=1738768520",
-      "https://cdn-live.sanaullastore.com/products/product_images/crimson-luxury-lawn-by-saira-shakira-2021-collection---rani-sahiba-cr21ls-6b-amber-_1_.jpg"
+      "https://aarikascloset.com/cdn/shop/files/siblingset-2_bd081c36-e4a8-4eeb-9fe5-172cae037af0_1400x.jpg?v=1749582004",
+      "https://stanwellskids.in/cdn/shop/files/1_fac19bea-ae2a-418e-a4ab-82dcdaa23f5d.jpg?v=1767872818&width=1080"
     ],
     "sizes": [
       "2-3Y",
@@ -262,8 +262,8 @@ window.PC_PRODUCTS = [
     "price": 3200,
     "salePrice": 2600,
     "images": [
-      "https://www.yourlibaas.com/cdn/shop/files/ZESH5webp_96cfbf4f-8f05-4f1a-8969-c4a91825fd52_1200x1200.webp?v=1738768520",
-      "https://cdn-live.sanaullastore.com/products/product_images/crimson-luxury-lawn-by-saira-shakira-2021-collection---rani-sahiba-cr21ls-6b-amber-_1_.jpg"
+      "https://stanwellskids.in/cdn/shop/files/1_fac19bea-ae2a-418e-a4ab-82dcdaa23f5d.jpg?v=1767872818&width=1080",
+      "https://includ.com/cdn/shop/files/d8ec224b-9839-4653-8d75-487ad971b709.webp?v=1780294283&width=800"
     ],
     "sizes": [
       "2-3Y",
@@ -290,8 +290,8 @@ window.PC_PRODUCTS = [
     "price": 1400,
     "salePrice": null,
     "images": [
-      "https://www.yourlibaas.com/cdn/shop/files/ZESH5webp_96cfbf4f-8f05-4f1a-8969-c4a91825fd52_1200x1200.webp?v=1738768520",
-      "https://cdn-live.sanaullastore.com/products/product_images/crimson-luxury-lawn-by-saira-shakira-2021-collection---rani-sahiba-cr21ls-6b-amber-_1_.jpg"
+      "https://includ.com/cdn/shop/files/d8ec224b-9839-4653-8d75-487ad971b709.webp?v=1780294283&width=800",
+      "https://www.yourlibaas.com/cdn/shop/files/ZESH5webp_96cfbf4f-8f05-4f1a-8969-c4a91825fd52_1200x1200.webp?v=1738768520"
     ],
     "sizes": [
       "2-3Y",
@@ -318,8 +318,8 @@ window.PC_PRODUCTS = [
     "price": 5500,
     "salePrice": null,
     "images": [
-      "https://firuz.pk/cdn/shop/collections/Op_787a.jpg?v=1669877661",
-      "https://saheliyan.pk/cdn/shop/collections/rn-image_picker_lib_temp_45141d32-ffcb-43d0-bb8e-40cbb0ca6680.jpg?v=1739094393"
+      "https://www.stylebyalif.com/cdn/shop/articles/Buy_Peshawari_Chappal_for_Men_Online_in_Pakistan_Style_By_Alif-1677822.webp?v=1778139503&width=1408",
+      "https://www.hushpuppies.com.pk/cdn/shop/files/shared_image_1.jpg?v=1745320603&width=786"
     ],
     "sizes": [
       "40",
@@ -347,8 +347,8 @@ window.PC_PRODUCTS = [
     "price": 8900,
     "salePrice": 7400,
     "images": [
-      "https://firuz.pk/cdn/shop/collections/Op_787a.jpg?v=1669877661",
-      "https://saheliyan.pk/cdn/shop/collections/rn-image_picker_lib_temp_45141d32-ffcb-43d0-bb8e-40cbb0ca6680.jpg?v=1739094393"
+      "https://www.hushpuppies.com.pk/cdn/shop/files/shared_image_1.jpg?v=1745320603&width=786",
+      "https://cdn.shopify.com/s/files/1/0699/8301/0981/files/luxury-handmade-men-s-wedding-shoes-on-a-wooden-table-featuring-premium-leather-oxfords-embroidered-khussa-and-modern-elevator-shoes-soft-studio-lighting-elegant-composition.png?v=1764221653"
     ],
     "sizes": [
       "40",
@@ -376,8 +376,8 @@ window.PC_PRODUCTS = [
     "price": 4200,
     "salePrice": null,
     "images": [
-      "https://firuz.pk/cdn/shop/collections/Op_787a.jpg?v=1669877661",
-      "https://saheliyan.pk/cdn/shop/collections/rn-image_picker_lib_temp_45141d32-ffcb-43d0-bb8e-40cbb0ca6680.jpg?v=1739094393"
+      "https://cdn.shopify.com/s/files/1/0699/8301/0981/files/luxury-handmade-men-s-wedding-shoes-on-a-wooden-table-featuring-premium-leather-oxfords-embroidered-khussa-and-modern-elevator-shoes-soft-studio-lighting-elegant-composition.png?v=1764221653",
+      "https://firuz.pk/cdn/shop/collections/Op_787a.jpg?v=1669877661"
     ],
     "sizes": [
       "36",
@@ -406,7 +406,7 @@ window.PC_PRODUCTS = [
     "salePrice": null,
     "images": [
       "https://firuz.pk/cdn/shop/collections/Op_787a.jpg?v=1669877661",
-      "https://saheliyan.pk/cdn/shop/collections/rn-image_picker_lib_temp_45141d32-ffcb-43d0-bb8e-40cbb0ca6680.jpg?v=1739094393"
+      "https://www.stylebyalif.com/cdn/shop/articles/Buy_Peshawari_Chappal_for_Men_Online_in_Pakistan_Style_By_Alif-1677822.webp?v=1778139503&width=1408"
     ],
     "sizes": [
       "40",
@@ -434,8 +434,8 @@ window.PC_PRODUCTS = [
     "price": 6500,
     "salePrice": null,
     "images": [
-      "https://bechly.pk/storage/categories/01KSAYSAW22VP24YJ3PEFQ56F9.webp",
-      "https://bechly.pk/storage/categories/01KSAYSAW22VP24YJ3PEFQ56F9.webp"
+      "https://bonanzasatrangi.com/cdn/shop/files/Oud-Bonanza.jpg?v=1771656631",
+      "https://khayest.pk/cdn/shop/articles/ChatGPT_Image_Jan_28_2026_05_04_21_PM.png?v=1770569740"
     ],
     "sizes": [
       "100ml"
@@ -458,8 +458,8 @@ window.PC_PRODUCTS = [
     "price": 4200,
     "salePrice": 3500,
     "images": [
-      "https://bechly.pk/storage/categories/01KSAYSAW22VP24YJ3PEFQ56F9.webp",
-      "https://bechly.pk/storage/categories/01KSAYSAW22VP24YJ3PEFQ56F9.webp"
+      "https://khayest.pk/cdn/shop/articles/ChatGPT_Image_Jan_28_2026_05_04_21_PM.png?v=1770569740",
+      "https://bonanzasatrangi.com/cdn/shop/files/Oud-Bonanza.jpg?v=1771656631"
     ],
     "sizes": [
       "100ml"
@@ -482,8 +482,8 @@ window.PC_PRODUCTS = [
     "price": 5200,
     "salePrice": null,
     "images": [
-      "https://bechly.pk/storage/categories/01KSAYSAW22VP24YJ3PEFQ56F9.webp",
-      "https://bechly.pk/storage/categories/01KSAYSAW22VP24YJ3PEFQ56F9.webp"
+      "https://bonanzasatrangi.com/cdn/shop/files/Oud-Bonanza.jpg?v=1771656631",
+      "https://khayest.pk/cdn/shop/articles/ChatGPT_Image_Jan_28_2026_05_04_21_PM.png?v=1770569740"
     ],
     "sizes": [
       "100ml"
@@ -506,8 +506,8 @@ window.PC_PRODUCTS = [
     "price": 9500,
     "salePrice": null,
     "images": [
-      "https://bechly.pk/storage/categories/01KSAYSAW22VP24YJ3PEFQ56F9.webp",
-      "https://bechly.pk/storage/categories/01KSAYSAW22VP24YJ3PEFQ56F9.webp"
+      "https://baginning.com/media/catalog/product/cache/17f7930b9630993becbd36a7c8a76b30/l/e/leather_crossbody_top_handle_large_tote_bags_16__1.jpg",
+      "https://www.portlandleathergoods.com/cdn/shop/files/cognac-lola-crossbody-tote-portland-leather-2_d77023f9-80c6-47c7-b967-7cd53e26ebe6.jpg?v=1774380954&width=1445"
     ],
     "sizes": [
       "One Size"
@@ -531,8 +531,8 @@ window.PC_PRODUCTS = [
     "price": 5800,
     "salePrice": null,
     "images": [
-      "https://bechly.pk/storage/categories/01KSAYSAW22VP24YJ3PEFQ56F9.webp",
-      "https://bechly.pk/storage/categories/01KSAYSAW22VP24YJ3PEFQ56F9.webp"
+      "https://www.portlandleathergoods.com/cdn/shop/files/cognac-lola-crossbody-tote-portland-leather-2_d77023f9-80c6-47c7-b967-7cd53e26ebe6.jpg?v=1774380954&width=1445",
+      "https://baginning.com/media/catalog/product/cache/17f7930b9630993becbd36a7c8a76b30/l/e/leather_crossbody_top_handle_large_tote_bags_16__1.jpg"
     ],
     "sizes": [
       "One Size"
@@ -556,8 +556,8 @@ window.PC_PRODUCTS = [
     "price": 8200,
     "salePrice": 6900,
     "images": [
-      "https://bechly.pk/storage/categories/01KSAYSAW22VP24YJ3PEFQ56F9.webp",
-      "https://bechly.pk/storage/categories/01KSAYSAW22VP24YJ3PEFQ56F9.webp"
+      "https://baginning.com/media/catalog/product/cache/17f7930b9630993becbd36a7c8a76b30/l/e/leather_crossbody_top_handle_large_tote_bags_16__1.jpg",
+      "https://www.portlandleathergoods.com/cdn/shop/files/cognac-lola-crossbody-tote-portland-leather-2_d77023f9-80c6-47c7-b967-7cd53e26ebe6.jpg?v=1774380954&width=1445"
     ],
     "sizes": [
       "One Size"
@@ -581,8 +581,8 @@ window.PC_PRODUCTS = [
     "price": 2200,
     "salePrice": null,
     "images": [
-      "https://bechly.pk/storage/categories/01KSAYSAW22VP24YJ3PEFQ56F9.webp",
-      "https://bechly.pk/storage/categories/01KSAYSAW22VP24YJ3PEFQ56F9.webp"
+      "https://brandloft.eu/categories/accessories.jpg",
+      "https://everestwolf.com/cdn/shop/articles/Handcrafted_Leather_Goods_-_Section_2_image_2.jpg?crop=center&height=1024&v=1747069535&width=1024"
     ],
     "sizes": [
       "One Size"
@@ -606,8 +606,8 @@ window.PC_PRODUCTS = [
     "price": 4800,
     "salePrice": null,
     "images": [
-      "https://bechly.pk/storage/categories/01KSAYSAW22VP24YJ3PEFQ56F9.webp",
-      "https://bechly.pk/storage/categories/01KSAYSAW22VP24YJ3PEFQ56F9.webp"
+      "https://everestwolf.com/cdn/shop/articles/Handcrafted_Leather_Goods_-_Section_2_image_2.jpg?crop=center&height=1024&v=1747069535&width=1024",
+      "https://brandloft.eu/categories/accessories.jpg"
     ],
     "sizes": [
       "One Size"
@@ -631,8 +631,8 @@ window.PC_PRODUCTS = [
     "price": 2800,
     "salePrice": 2200,
     "images": [
-      "https://bechly.pk/storage/categories/01KSAYSAW22VP24YJ3PEFQ56F9.webp",
-      "https://bechly.pk/storage/categories/01KSAYSAW22VP24YJ3PEFQ56F9.webp"
+      "https://brandloft.eu/categories/accessories.jpg",
+      "https://everestwolf.com/cdn/shop/articles/Handcrafted_Leather_Goods_-_Section_2_image_2.jpg?crop=center&height=1024&v=1747069535&width=1024"
     ],
     "sizes": [
       "One Size"
