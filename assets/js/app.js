@@ -9,7 +9,7 @@
   var off = function (p) { return Math.round(100 - cur(p) / p.price * 100); };
   var href = function (f) { return R + (f === 'index' ? 'index.html' : 'pages/' + f + '.html'); };
   /* Keep remote product image URLs absolute; prefix only local site paths. */
-  var imageSrc = function (u) { return /^(https?:)?\\/\\//i.test(String(u || '')) ? String(u) : R + String(u || ''); };
+  var imageSrc = function (u) { u = String(u || ''); return u.indexOf('https://') === 0 || u.indexOf('http://') === 0 || u.indexOf('//') === 0 ? u : R + u; };
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var byId = function (id) { return P.filter(function (p) { return p.id === id; })[0]; };
 
@@ -100,7 +100,7 @@
       document.head.appendChild(ld);
       var sel = { size: p.sizes.length === 1 ? p.sizes[0] : '', color: p.colors.length === 1 ? p.colors[0] : '' }, qty = 1;
       var group = function (k, label, arr) { return '<div class="og"><b>' + label + (sel[k] && arr.length === 1 ? '' : ' (select one)') + '</b><div class="opts" data-k="' + k + '">' + arr.map(function (v) { return '<button type="button" class="' + (sel[k] === v ? 'on' : '') + '">' + esc(v) + '</button>'; }).join('') + '</div></div>'; };
-      PD.innerHTML = '<div class="gal"><div class="main"><img id="mi" src="' + R + p.images[0] + '" alt="' + esc(p.name) + '"></div><div class="thumbs">' + p.images.map(function (im, n) { return '<button type="button" class="' + (n ? '' : 'on') + '" aria-label="Image ' + (n + 1) + '"><img src="' + imageSrc(im) + '" alt=""></button>'; }).join('') + '</div></div>' +
+      PD.innerHTML = '<div class="gal"><div class="main"><img id="mi" src="' + imageSrc(p.images[0]) + '" alt="' + esc(p.name) + '"></div><div class="thumbs">' + p.images.map(function (im, n) { return '<button type="button" class="' + (n ? '' : 'on') + '" aria-label="Image ' + (n + 1) + '"><img src="' + imageSrc(im) + '" alt=""></button>'; }).join('') + '</div></div>' +
         '<div><h1>' + esc(p.name) + '</h1><p class="big">' + money(cur(p)) + (onSale(p) ? ' <s>' + money(p.price) + '</s><span class="off">' + off(p) + '% off</span>' : '') + '</p><p class="stock ' + (p.inStock ? '' : 'no') + '">' + (p.inStock ? 'In stock' : 'Out of stock') + ' &middot; SKU ' + esc(p.sku) + '</p><p style="margin-top:12px">' + esc(p.description) + '</p>' +
         group('size', 'Size', p.sizes) + group('color', 'Colour', p.colors) +
         '<div class="og"><b>Quantity</b><div class="qty"><button type="button" id="mn" aria-label="Decrease">-</button><span id="qv">1</span><button type="button" id="pl" aria-label="Increase">+</button></div></div><p class="err" id="err" role="alert"></p>' +
