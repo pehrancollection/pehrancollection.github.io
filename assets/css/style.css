@@ -26,7 +26,7 @@ h1{font-size:clamp(2.2rem,5vw,3.8rem)}h2{font-size:clamp(1.7rem,3vw,2.4rem)}
 .btn:hover{background:var(--gold);border-color:var(--gold);color:var(--ink)}
 .btn.ghost{background:transparent;color:var(--ink)}.btn.ghost:hover{background:var(--ink);color:var(--ivory)}
 .btn[disabled]{opacity:.45;cursor:not-allowed}
-.hero{background:var(--ink) url(../images/hero.svg) center/cover;color:var(--ivory);min-height:min(78vh,680px);display:flex;align-items:center}
+.hero{background:linear-gradient(90deg,rgba(23,23,23,.78),rgba(23,23,23,.12)),url("https://mtjonline.com/cdn/shop/files/01_42dc7a3a-503f-4ca9-8087-320f018927dd_1370x.jpg?v=1757317744") center/cover;color:var(--ivory);min-height:min(78vh,680px);display:flex;align-items:center}
 .hero h1{color:var(--ivory);max-width:12ch;margin-bottom:18px}.hero p{max-width:42ch;margin-bottom:28px;opacity:.85}
 .hero .btn{background:transparent;color:var(--ivory);border-color:var(--gold)}.hero .btn:hover{background:var(--gold);color:var(--ink)}
 .hero .tl{margin-left:22px;border-bottom:1px solid var(--gold)}
