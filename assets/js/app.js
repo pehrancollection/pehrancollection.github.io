@@ -38,7 +38,7 @@
   /* ---------- product card ---------- */
   function card(p) {
     var tag = !p.inStock ? '<span class="bdg">Sold out</span>' : onSale(p) ? '<span class="bdg sale">-' + off(p) + '%</span>' : p.newArrival ? '<span class="bdg">New</span>' : '';
-    return '<a class="card" href="' + R + 'pages/product-details.html?id=' + p.id + '"><div class="ph"><img loading="lazy" src="' + imageSrc(p.images[0]) + '" alt="' + esc(p.name) + '">' + (p.images[1] ? '<img class="alt" loading="lazy" src="' + imageSrc(p.images[1]) + '" alt="">' : '') + tag + '</div><h3>' + esc(p.name) + '</h3><p class="pr">' + money(cur(p)) + (onSale(p) ? '<s>' + money(p.price) + '</s>' : '') + '</p></a>';
+    return '<a class="card" href="' + R + 'pages/product-details.html?id=' + p.id + '"><div class="ph"><img loading="lazy" src="' + imageSrc(p.images[0]) + '" onerror="this.onerror=null;var a=this.parentNode.querySelector(\'.alt\');if(a){this.src=a.src;a.remove();}" alt="' + esc(p.name) + '">' + (p.images[1] ? '<img class="alt" loading="lazy" src="' + imageSrc(p.images[1]) + '" alt="">' : '') + tag + '</div><h3>' + esc(p.name) + '</h3><p class="pr">' + money(cur(p)) + (onSale(p) ? '<s>' + money(p.price) + '</s>' : '') + '</p></a>';
   }
 
   /* ---------- home ---------- */
