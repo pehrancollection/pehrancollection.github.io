@@ -150,9 +150,9 @@ window.PC_PRODUCTS = [
     "price": 14500,
     "salePrice": null,
     "images": [
-      "https://cdn-live.sanaullastore.com/products/product_images/crimson-luxury-lawn-by-saira-shakira-2021-collection---rani-sahiba-cr21ls-6b-amber-_1_.jpg",
+      "https://www.alkarimfabric.com/cdn/shop/files/SignybyTawakkalFabricEmbroideredChiffonCollection2025_0009_Layer19_7d2c7d57-1bbd-4cbe-82c8-f93fe8a51bf2.jpg?v=1754721731",
       "https://pehnawastore.pk/cdn/shop/files/L25-5B-_5_1024x1024_fb72a04a-3180-4b57-9329-6399b13b087c.jpg?v=1745073197&width=533"
-    ],
+    ,
     "sizes": [
       "S",
       "M",
@@ -376,9 +376,9 @@ window.PC_PRODUCTS = [
     "price": 4200,
     "salePrice": null,
     "images": [
-      "https://cdn.shopify.com/s/files/1/0699/8301/0981/files/luxury-handmade-men-s-wedding-shoes-on-a-wooden-table-featuring-premium-leather-oxfords-embroidered-khussa-and-modern-elevator-shoes-soft-studio-lighting-elegant-composition.png?v=1764221653",
-      "https://firuz.pk/cdn/shop/collections/Op_787a.jpg?v=1669877661"
-    ],
+      "https://www.alnasser.pk/cdn/shop/files/SE006SS24-BLACK_3_Copy.jpg?v=1709277023",
+      "https://vivawalkofficial.com/cdn/shop/files/ORANGE1.webp?v=1770273750"
+    ,
     "sizes": [
       "36",
       "37",
@@ -405,9 +405,9 @@ window.PC_PRODUCTS = [
     "price": 7200,
     "salePrice": null,
     "images": [
-      "https://firuz.pk/cdn/shop/collections/Op_787a.jpg?v=1669877661",
-      "https://www.stylebyalif.com/cdn/shop/articles/Buy_Peshawari_Chappal_for_Men_Online_in_Pakistan_Style_By_Alif-1677822.webp?v=1778139503&width=1408"
-    ],
+      "https://img.magnific.com/premium-photo/neatly-placed-pair-white-sneakers-white-surface-soft-natural-lighting_1141864-4972.jpg?q=80&semt=ais_hybrid&w=740",
+      "https://www.hushpuppies.com.pk/cdn/shop/files/shared_image_1.jpg?v=1745320603&width=786"
+    ,
     "sizes": [
       "40",
       "41",
@@ -581,9 +581,9 @@ window.PC_PRODUCTS = [
     "price": 2200,
     "salePrice": null,
     "images": [
-      "https://brandloft.eu/categories/accessories.jpg",
-      "https://everestwolf.com/cdn/shop/articles/Handcrafted_Leather_Goods_-_Section_2_image_2.jpg?crop=center&height=1024&v=1747069535&width=1024"
-    ],
+      "https://cdn.shopify.com/s/files/1/0753/9199/2086/files/wcmedbrown1.jpg",
+      "https://carterasdepiel.es/img/cms/54544.jpg"
+    ,
     "sizes": [
       "One Size"
     ],
@@ -631,9 +631,9 @@ window.PC_PRODUCTS = [
     "price": 2800,
     "salePrice": 2200,
     "images": [
-      "https://brandloft.eu/categories/accessories.jpg",
-      "https://everestwolf.com/cdn/shop/articles/Handcrafted_Leather_Goods_-_Section_2_image_2.jpg?crop=center&height=1024&v=1747069535&width=1024"
-    ],
+      "https://assets.lummi.ai/assets/QmckybK9TxuNj2E19nzxqCgFu1Mr36SxWfUGU9XGU4FvZA",
+      "https://cdn.luxe.digital/media/20230306153514/types-of-sunglasses-luxe-digital-1560x780.jpg"
+    ,
     "sizes": [
       "One Size"
     ],
